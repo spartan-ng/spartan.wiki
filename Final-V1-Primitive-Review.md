@@ -3,12 +3,6 @@
 | ✅ Checked |
 | ☐ Unchecked |
 
-
- - [x] checked
- - [ ] not checked
-
-
-
 | primitive       | reviewer(s)   | Inputs/outputs naming consistency   | doc examples   | 3rd party linking   | all exports available   | brn no tailwind dependency   | Verify all form control compatibile   |
 |:----------------|:--------------|:------------------------------------|:---------------|:--------------------|:------------------------|:-----------------------------|:---------------------------------------|
 | accordion       |               |  ☐                                      | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
