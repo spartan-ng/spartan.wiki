@@ -53,4 +53,4 @@
 | toggle          |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | toggle-group    |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | tooltip         |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
-| typography      |               | ☐                                   | ☐              | N/A                  | ☐                       | N/A                            | N/A                                       |
+| typography      |      Sammy         | ✅                                   | ✅              | N/A                  | ✅                       | N/A                            | N/A                                       |
