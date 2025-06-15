@@ -6,7 +6,7 @@
 | primitive       | reviewer(s)   | Inputs/outputs naming consistency   | doc examples   | 3rd party linking   | all exports available   | brn no tailwind dependency   | Verify all form control compatibile   |
 |:----------------|:--------------|:------------------------------------|:---------------|:--------------------|:------------------------|:-----------------------------|:---------------------------------------|
 | accordion       |               |  ☐                                      | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
-| alert           |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
+| alert           |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                      |
 | alert-dialog    |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
 | aspect-ratio    |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
 | avatar          |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
