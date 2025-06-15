@@ -1,6 +1,7 @@
 | Legend     |
 |------------|
 | ✅ Checked |
+|❌ Issue|
 | ☐ Unchecked |
 |N/A - Not Applicable|
 
