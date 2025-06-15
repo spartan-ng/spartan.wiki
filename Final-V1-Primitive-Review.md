@@ -53,4 +53,4 @@
 | toggle          |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | toggle-group    |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | tooltip         |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
-| typography      |      Sammy         | ✅                                   | ✅              | N/A                  | ✅                       | N/A                            | N/A                                       |
+| typography      |      [thatsamsonkid](https://github.com/thatsamsonkid)         | ✅                                   | ✅              | N/A                  | ✅                       | N/A                            | N/A                                       |
