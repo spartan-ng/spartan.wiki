@@ -35,7 +35,7 @@
 | label           |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
 | menubar         |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | navigation-menu |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                      |
-| pagination      |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
+| pagination      | [marcjulian](https://github.com/marcjulian)              | ✅                                   | ✅              | N/A                   | ✅                       | N/A                            | N/A                                       |
 | popover         |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | progress        |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
 | radio-group     |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
