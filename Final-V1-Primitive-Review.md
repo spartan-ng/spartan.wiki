@@ -7,7 +7,7 @@
 
 | primitive       | reviewer(s)   | Inputs/outputs naming consistency   | doc examples   | 3rd party linking   | all exports available   | brn no tailwind dependency   | Verify all form control compatibile   |
 |:----------------|:--------------|:------------------------------------|:---------------|:--------------------|:------------------------|:-----------------------------|:---------------------------------------|
-| accordion       |               |  ☐                                      | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
+| accordion       | [marcjulian](https://github.com/marcjulian)               |  ✅                                      | ✅              | N/A                   | ✅                       | ✅                            | N/A                                     |
 | alert           |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                      |
 | alert-dialog    |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | aspect-ratio    |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                      |
