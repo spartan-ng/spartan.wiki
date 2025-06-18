@@ -31,7 +31,7 @@
 | hover-card      |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | icon            |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                      |
 | input           |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
-| input-otp       |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
+| input-otp       | [marcjulian](https://github.com/marcjulian)              | ✅                                   | ✅              | N/A                   | ✅                       | ✅                            | ✅                                      |
 | label           |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
 | menubar         |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | navigation-menu |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                      |
