@@ -12,7 +12,7 @@
 | alert-dialog    |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | aspect-ratio    |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                      |
 | avatar          |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
-| badge           |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
+| badge           | [marcjulian](https://github.com/marcjulian)              | ✅                                   | ✅              | N/A                   | ✅                       | N/A                            | N/A                                       |
 | breadcrumb      |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                      |
 | button          |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | calendar        |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
