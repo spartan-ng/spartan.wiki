@@ -16,7 +16,7 @@
 | breadcrumb      | [marcjulian](https://github.com/marcjulian)              | ✅                                   | ✅              | N/A                   | ✅                       | N/A                            | N/A                                      |
 | button          |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | calendar        |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
-| card            |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
+| card            |  [elite-benni](https://github.com/elite-benni)   | ✅ | ✅           | N/A                  | ✅      | N/A| N/A                                       |
 | carousel        |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
 | checkbox        |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | ☐                                      |
 | collapsible     |               | ☐                                   | ☐              | ☐                   | ☐                       | ☐                            | N/A                                       |
