@@ -11,7 +11,7 @@
 | alert           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
 | alert-dialog    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | aspect-ratio    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
-| avatar          |[thatsamsonkid](https://github.com/thatsamsonkid)|  ✅  |  ☐  |  ✅  |  ✅  |  ✅  | N/A |
+| avatar          |[thatsamsonkid](https://github.com/thatsamsonkid)|  ✅  |  ✅  |  ✅  |  ✅  |  ✅  | N/A |
 | badge           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
 | breadcrumb      | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
 | button          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
