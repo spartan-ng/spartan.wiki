@@ -16,8 +16,8 @@
 | breadcrumb      | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
 | button          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | calendar        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
-| card            |  [elite-benni](https://github.com/elite-benni)  |  ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
-| carousel        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| card            | [elite-benni](https://github.com/elite-benni)   |  ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
+| carousel        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A  | N/A |
 | checkbox        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | collapsible     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | combobox        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
