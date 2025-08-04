@@ -24,7 +24,7 @@
 | command         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | context-menu    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | data-table      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
-| date-picker     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| date-picker     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A |  ✅ | ✅ | ✅ |
 | dialog          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | dropdown-menu   |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | form-field      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
