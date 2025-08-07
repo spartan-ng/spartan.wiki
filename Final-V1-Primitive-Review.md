@@ -42,8 +42,8 @@
 | scroll-area     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | select          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | separator       |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
-| sheet           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
-| skeleton        | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
+| sheet           | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |
+| skeleton        | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ | N/A | N/A |
 | slider          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | sonner          | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | ✅ |  ✅  | N/A | N/A |
 | spinner         | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
