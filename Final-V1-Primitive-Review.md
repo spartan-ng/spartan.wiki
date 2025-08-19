@@ -25,7 +25,7 @@
 | context-menu    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | data-table      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | date-picker     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A |  ✅ | ✅ | ✅ |
-| dialog          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| dialog          | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅ |  ✅ | N/A |
 | dropdown-menu   |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | form-field      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | hover-card      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
