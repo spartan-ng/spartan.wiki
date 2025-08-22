@@ -37,7 +37,7 @@
 | navigation-menu |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | pagination      | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
 | popover         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
-| progress        | [ashley-hunter](https://github.com/ashley-hunter)                                                |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | N/A |
+| progress        | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | N/A |
 | radio-group     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | scroll-area     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | select          |[thatsamsonkid](https://github.com/thatsamsonkid)|  ☐  |  ☐  |  ☐  |  ✅  |  ✅  | ✅ |
@@ -47,7 +47,7 @@
 | slider          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | sonner          | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | ✅ |  ✅  | N/A | N/A |
 | spinner         | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
-| switch          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| switch          | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | N/A |
 | table           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | tabs            | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | ✅ | N/A |
 | textarea        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
