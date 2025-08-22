@@ -47,7 +47,7 @@
 | slider          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | sonner          | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | ✅ |  ✅  | N/A | N/A |
 | spinner         | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
-| switch          | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | N/A |
+| switch          | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | ✅ |
 | table           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | tabs            | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | ✅ | N/A |
 | textarea        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
