@@ -32,7 +32,7 @@
 | icon            |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | input           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | input-otp       | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | ✅ | ✅ |
-| label           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| label           | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
 | menubar         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | navigation-menu |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | pagination      | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
