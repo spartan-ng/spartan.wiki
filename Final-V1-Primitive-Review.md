@@ -14,7 +14,7 @@
 | avatar          | [thatsamsonkid](https://github.com/thatsamsonkid)|  ✅  |  ✅  |  ✅  |  ✅  |  ✅  | N/A |
 | badge           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
 | breadcrumb      | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
-| button          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| button          | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
 | calendar        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | card            | [elite-benni](https://github.com/elite-benni)   |  ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
 | carousel        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A  | N/A |
