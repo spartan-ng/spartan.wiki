@@ -31,7 +31,7 @@
 | form-field      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | hover-card      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | icon            |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
-| input           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| input           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A  |  ✅  |  N/A  | ✅ |
 | input-group        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | input-otp       | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | ✅ | ✅ |
 | label           | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
@@ -53,7 +53,7 @@
 | switch          | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | ✅ |
 | table           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | tabs            | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | ✅ | N/A |
-| textarea        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| textarea        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A  |  ✅  |  N/A  | ✅ |
 | toggle          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | toggle-group    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | tooltip         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
