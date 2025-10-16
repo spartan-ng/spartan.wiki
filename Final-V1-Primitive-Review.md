@@ -19,7 +19,7 @@
 | calendar        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | card            | [elite-benni](https://github.com/elite-benni)   |  ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
 | carousel        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A  | N/A |
-| checkbox        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| checkbox        | [elite-benni](https://github.com/elite-benni)   |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | ✅ |
 | collapsible     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | combobox        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | command         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
