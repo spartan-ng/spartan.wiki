@@ -42,7 +42,7 @@
 | progress        | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | N/A |
 | radio-group     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | scroll-area     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
-| select          |[thatsamsonkid](https://github.com/thatsamsonkid)|  ☐  |   ✅  |   ✅  |  ✅  |  ✅  | ✅ |
+| select          |[thatsamsonkid](https://github.com/thatsamsonkid)|  ✅  |   ✅  |   ✅  |  ✅  |  ✅  | ✅ |
 | separator       | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |
 | sidebar        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | sheet           | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |
