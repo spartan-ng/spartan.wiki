@@ -11,7 +11,7 @@
 | alert           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
 | alert-dialog    | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
 | aspect-ratio    | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
-| autocomplete    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| autocomplete    | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | ✅ |
 | avatar          | [thatsamsonkid](https://github.com/thatsamsonkid)|  ✅  |  ✅  |  ✅  |  ✅  |  ✅  | N/A |
 | badge           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
 | breadcrumb      | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A |  ✅  |  N/A | N/A |
