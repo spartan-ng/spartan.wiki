@@ -40,7 +40,7 @@
 | pagination      | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
 | popover         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | progress        | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | N/A |
-| radio-group     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  | ✅ |  ✅  | ☐ |
+| radio-group     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  | ✅ |  ✅  | ✅ |
 | scroll-area     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | select          |[thatsamsonkid](https://github.com/thatsamsonkid)|  ✅  |   ✅  |   ✅  |  ✅  |  ✅  | ✅ |
 | separator       | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |
