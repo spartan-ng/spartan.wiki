@@ -54,7 +54,7 @@
 | table           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅ | N/A | N/A |
 | tabs            | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | ✅ | N/A |
 | textarea        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A  |  ✅  |  N/A  | ✅ |
-| toggle          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| toggle          | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
 | toggle-group    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | tooltip         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | typography      |[thatsamsonkid](https://github.com/thatsamsonkid)| ✅  | ❌ | N/A  | ✅ | N/A | N/A |
