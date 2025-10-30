@@ -20,7 +20,7 @@
 | card            | [elite-benni](https://github.com/elite-benni)   |  ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
 | carousel        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A  | N/A |
 | checkbox        | [elite-benni](https://github.com/elite-benni)   |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | ✅ |
-| collapsible     |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| collapsible     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A |  ✅  |  ✅  | N/A |
 | combobox        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | command         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | context-menu    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
