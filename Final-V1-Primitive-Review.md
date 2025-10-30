@@ -28,6 +28,7 @@
 | date-picker     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A |  ✅ | ✅ | ✅ |
 | dialog          | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅ |  ✅ | N/A |
 | dropdown-menu   |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| empty           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |
 | form-field      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | hover-card      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | icon            | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A | N/A |
@@ -49,7 +50,7 @@
 | skeleton        | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ | N/A | N/A |
 | slider          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | sonner          | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | ✅ |  ✅  | N/A | N/A |
-| spinner         | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
+| spinner         | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | ✅ |  ✅  | N/A | N/A |
 | switch          | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | ✅ |
 | table           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅ | N/A | N/A |
 | tabs            | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | ✅ | N/A |
