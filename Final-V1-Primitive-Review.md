@@ -38,7 +38,7 @@
 | input-group     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | ✅ |
 | input-otp       | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | ✅ | ✅ |
 | item            | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |
-| kbd             |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| kbd             | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |
 | label           | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
 | menubar         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | navigation-menu |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
