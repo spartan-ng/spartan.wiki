@@ -24,11 +24,11 @@
 | collapsible     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A |  ✅  |  ✅  | N/A |
 | combobox        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | command         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
-| context-menu    |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| context-menu    | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | ✅  |  ✅  | N/A  | N/A |
 | data-table      | [marcjulian](https://github.com/marcjulian)     |  N/A  |  ✅ | ✅ | N/A | N/A | N/A |
 | date-picker     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A |  ✅ | ✅ | ✅ |
 | dialog          | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅ |  ✅ | N/A |
-| dropdown-menu   |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| dropdown-menu   | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | ✅  |  ✅  | N/A  | N/A |
 | empty           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |
 | field           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | form-field      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
@@ -40,7 +40,7 @@
 | item            | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |
 | kbd             | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |
 | label           | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
-| menubar         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| menubar         | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | ✅  |  ✅  | N/A  | N/A |
 | navigation-menu |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | pagination      | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | N/A |  ✅  | N/A | N/A |
 | popover         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
