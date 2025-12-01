@@ -30,7 +30,7 @@
 | dialog          | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅ |  ✅ | N/A |
 | dropdown-menu   | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | ✅  |  ✅  | N/A  | N/A |
 | empty           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |
-| field           |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| field           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |
 | form-field      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | hover-card      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
 | icon            | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A | N/A |
