@@ -50,7 +50,7 @@
 | scroll-area     | [merlinmoos](https://github.com/MerlinMoos) |  ✅  |  ✅  |  ✅  |  ✅  |  N/A | N/A |
 | select          |[thatsamsonkid](https://github.com/thatsamsonkid)|  ✅  |   ✅  |   ✅  |  ✅  |  ✅  | ✅ |
 | separator       | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |
-| sidebar        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| sidebar         | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A | ✅ | N/A | N/A |
 | sheet           | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |
 | skeleton        | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ | N/A | N/A |
 | slider          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
