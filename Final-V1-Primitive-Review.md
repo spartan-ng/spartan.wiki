@@ -22,7 +22,7 @@
 | carousel        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A  | N/A |
 | checkbox        | [elite-benni](https://github.com/elite-benni)   |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | ✅ |
 | collapsible     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A |  ✅  |  ✅  | N/A |
-| combobox        |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| combobox        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | ✅ |
 | command         | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  | ✅ | N/A |
 | context-menu    | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | ✅  |  ✅  | N/A  | N/A |
 | data-table      | [marcjulian](https://github.com/marcjulian)     |  N/A  |  ✅ | ✅ | N/A | N/A | N/A |
