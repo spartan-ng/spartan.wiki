@@ -62,5 +62,5 @@
 | textarea        | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A  |  ✅  |  N/A  | ✅ |
 | toggle          | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  ✅  | N/A |
 | toggle-group    | [marcjulian](https://github.com/marcjulian)     |  ✅ |  ✅  |  N/A  |  ✅  |  ✅  | ✅ |
-| tooltip         |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | N/A |
+| tooltip         | [merlinmoos](https://github.com/MerlinMoos) |  ✅   |  ✅   |  N/A  |  ✅   |  N/A  | N/A |
 | typography      |[thatsamsonkid](https://github.com/thatsamsonkid)| ✅  | ❌ | N/A  | ✅ | N/A | N/A |
