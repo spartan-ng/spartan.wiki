@@ -46,7 +46,7 @@
 | popover         | [marcjulian](https://github.com/marcjulian)     |  ✅ |  ✅  | N/A |  ✅  |  ✅ | N/A |
 | progress        | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | N/A |
 | radio-group     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  | ✅ |  ✅  | ✅ |
-| resizable       |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
+| resizable       |  [merlinmoos](https://github.com/MerlinMoos) |  ✅   |  ✅   |  N/A  |  ✅   |  N/A  | N/A |
 | scroll-area     | [merlinmoos](https://github.com/MerlinMoos)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A | N/A |
 | select          |                                                 |   ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | separator       | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |
