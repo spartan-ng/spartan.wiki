@@ -53,7 +53,7 @@
 | sidebar         | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A | ✅ | N/A | N/A |✅  |
 | sheet           | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |✅  |
 | skeleton        | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ | N/A | N/A |✅  |
-| slider          |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ | ☐ |
+| slider          | [elite-benni](https://github.com/elite-benni)   |  ✅  |  ✅  | N/A |  ✅  | ✅ | ✅ |✅  |
 | sonner          | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | ✅ |  ✅  | N/A | N/A |✅  |
 | spinner         | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅  | ✅ |  ✅  | N/A | N/A |✅  |
 | switch          | [ashley-hunter](https://github.com/ashley-hunter) |  ✅  |  ✅  |  N/A  |  ✅  | ✅  | ✅ |✅  |
