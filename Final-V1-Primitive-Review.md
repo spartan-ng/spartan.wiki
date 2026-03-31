@@ -31,7 +31,6 @@
 | dropdown-menu   | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | ✅  |  ✅  | N/A  | N/A |✅  |
 | empty           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |✅  |
 | field           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  |  ✅  |  N/A  | N/A |✅  |
-| form-field      |                                                 |  ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |
 | hover-card      | [merlinmoos](https://github.com/MerlinMoos) |  ✅   |  ✅   |  N/A  |  ✅   |  N/A  | N/A |✅  |
 | icon            | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A | N/A |✅  |
 | input           | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅ |  N/A  |  ✅  |  N/A  | ✅ |✅  |
