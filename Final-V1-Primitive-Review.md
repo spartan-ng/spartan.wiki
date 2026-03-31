@@ -47,7 +47,7 @@
 | radio-group     | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  |  N/A  | ✅ |  ✅  | ✅ |✅  |
 | resizable       |  [merlinmoos](https://github.com/MerlinMoos) |  ✅   |  ✅   |  N/A  |  ✅   |  N/A  | N/A |✅  |
 | scroll-area     | [merlinmoos](https://github.com/MerlinMoos)     |  ✅  |  ✅  |  ✅  |  ✅  |  N/A | N/A |✅  |
-| select          |                                                 |   ☐  |  ☐  |  ☐  |  ☐  |  ☐  | ☐ |☐ |
+| select          | [marcjulian](https://github.com/marcjulian)     |   ✅  |  ✅  |  N/A  |  ✅  |  ✅ | ✅ | ✅ |
 | separator       | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |✅  |
 | sidebar         | [marcjulian](https://github.com/marcjulian)     |  ✅  |  ✅  | N/A | ✅ | N/A | N/A |✅  |
 | sheet           | [marcjulian](https://github.com/marcjulian)     | ✅  |  ✅ | N/A |  ✅ |  ✅ | N/A |✅  |
